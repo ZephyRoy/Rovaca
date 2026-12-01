@@ -85,3 +85,8 @@ rovaca HaplotypeCaller -I sample.bam -O output.g.vcf -R reference.fasta --emit-r
 ## Additional Information
 
 For further details and updates, please refer to the official documentation or reach out to the development team.
+
+NOTE: This repository is still in a **preliminary stage** of development, and **ongoing maintenance or future updates are not guaranteed**.
+
+If you are looking for a **commercial edition** featuring **higher performance, enhanced stability, and continuous maintenance & support**, please get in touch:
+- Contact: `roy.qiwen@foxmail.com`; `yinlonghui@bgi.com`
